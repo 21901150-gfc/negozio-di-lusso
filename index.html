@@ -2816,6 +2816,8 @@
         var vids = document.querySelectorAll('video.product-video');
         function tryPlay() {
             vids.forEach(function (v) {
+                var slide = v.closest ? v.closest('.gallery-slide') : null;
+                if (slide && !slide.classList.contains('is-active')) { return; }
                 if (v.paused) {
                     var pr = v.play();
                     if (pr && pr.catch) { pr.catch(function () {}); }
