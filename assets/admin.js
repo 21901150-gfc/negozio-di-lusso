@@ -308,9 +308,20 @@
         if (k === 'price') {
             var digits = String(el.value).replace(/[^0-9]/g, '');
             p.price = digits ? Number(digits) : null;
+            refreshSummary(el, p);
             return;
         }
         p[k] = el.value;
+        if (k === 'brand' || k === 'name') refreshSummary(el, p);
+    }
+
+    /* 접힌 카드의 요약 줄도 입력하는 즉시 맞춰 준다 */
+    function refreshSummary(el, p) {
+        var det = el.closest ? el.closest('details') : null;
+        if (!det) return;
+        var sum = det.querySelector('.ngl-sum-txt');
+        if (!sum) return;
+        sum.textContent = (p.brand || '') + ' · ' + (p.name || '(이름 없음)') + (won(p.price) ? ' · ' + won(p.price) : '');
     }
 
     function onChange(e) {
@@ -327,6 +338,13 @@
 
     /* ---------- 동작 ---------- */
     function onClick(e) {
+        /* 탭 전환 */
+        var tabBtn = e.target.closest('[data-tab]');
+        if (tabBtn) {
+            tab = tabBtn.getAttribute('data-tab');
+            renderAll();
+            return;
+        }
         var btn = e.target.closest('[data-act]');
         if (!btn) return;
         var act = btn.getAttribute('data-act');
