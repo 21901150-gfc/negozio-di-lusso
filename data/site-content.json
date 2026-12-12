@@ -1,0 +1,373 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-12T15:28:11+09:00",
+  "settings": {
+    "notice": "",
+    "heroBadge": "OFFICIAL B2B BOUTIQUE SUPPLY",
+    "heroTitle": "밀라노 부티크의 감동을<br>당신의 <span>일상으로.</span>",
+    "heroSub": "유통 거품은 덜어내고 100% 정품 신뢰만 담았습니다.<br>이탈리아 50여 개 공식 부티크 직수입 프라이빗 셀렉숍",
+    "collectionSub": "Curated Collection",
+    "collectionTitle": "부티크 인기 베스트셀러",
+    "soldoutDivider": "SOLD OUT · 품절"
+  },
+  "products": [
+    {
+      "id": "kiton-knit-fit",
+      "status": "on",
+      "brand": "KITON",
+      "name": "키톤 니트 핏 러닝 슈즈 블랙",
+      "code": "USSFITSN008090309G",
+      "subEn": "Kiton Knit FIT Running Shoes Black",
+      "spec": "블랙 · 이탈리아 나폴리 공방 제작 · 코튼 스트레치 니트 원피스 어퍼 · 자수 키톤 로고 · 시그니처 레드 팁 메시 레이스 · 국내 260~265mm 정사이즈 추천",
+      "size": "EU 41 (UK 7 · 260~265mm) · 남성 · 초경량 화이트 러너 솔 · 무료배송",
+      "price": 620000,
+      "priceLabel": "판매가",
+      "priceNote": "이탈리아 부티크 직수입 정품 · 무료배송",
+      "video": {
+        "src": "videos/kiton_knit_fit.mp4",
+        "poster": "videos/kiton_knit_fit_poster.jpg",
+        "alt": "키톤 니트 핏 러닝 슈즈 블랙 EU 41"
+      },
+      "images": [
+        {
+          "src": "images/kiton_1.jpg",
+          "alt": "키톤 니트 핏 러닝 슈즈 블랙 측면"
+        },
+        {
+          "src": "images/kiton_2.jpg",
+          "alt": "키톤 니트 핏 러닝 슈즈 블랙 한 켤레"
+        },
+        {
+          "src": "images/kiton_3.jpg",
+          "alt": "키톤 니트 핏 러닝 슈즈 화이트 러너 솔·후면"
+        },
+        {
+          "src": "images/kiton_4.jpg",
+          "alt": "키톤 니트 핏 러닝 슈즈 니트 어퍼 디테일"
+        }
+      ]
+    },
+    {
+      "id": "gorham-vest",
+      "status": "on",
+      "brand": "POLO RALPH LAUREN",
+      "name": "고햄 다운 베스트",
+      "code": "MNPOOTW1N220218001",
+      "subEn": "",
+      "spec": "폴로 블랙 · 650 필파워 오리 다운 75% · 발수 립스탑 · 2웨이 지퍼 · 시그니처 포니 자수",
+      "size": "사이즈 L (KR 105) · 남성 · 모크넥 · 지퍼 포켓 4개 · 드로스트링 밑단",
+      "price": 489000,
+      "priceLabel": "판매가",
+      "priceNote": "공식몰 판매가 <s style=\"opacity:0.7;\">549,000원</s>(품절) 대비 11% 할인 · 미국 공식 유통 정품 · 무료배송",
+      "video": {
+        "src": "videos/gorham_vest.mp4",
+        "poster": "videos/gorham_vest_poster.jpg",
+        "alt": "폴로 랄프 로렌 고햄 다운 베스트 폴로 블랙 사이즈 L"
+      },
+      "images": [
+        {
+          "src": "images/gorham_1.jpg",
+          "alt": "폴로 랄프 로렌 고햄 다운 베스트 폴로 블랙 정면"
+        },
+        {
+          "src": "images/gorham_2.jpg",
+          "alt": "고햄 다운 베스트 착용 컷 정면"
+        },
+        {
+          "src": "images/gorham_3.jpg",
+          "alt": "고햄 다운 베스트 착용 컷 후면"
+        },
+        {
+          "src": "images/gorham_4.jpg",
+          "alt": "고햄 다운 베스트 지퍼·포니 자수 디테일"
+        }
+      ]
+    },
+    {
+      "id": "polo-cardigan",
+      "status": "on",
+      "brand": "POLO RALPH LAUREN",
+      "name": "플래드 워셔블 울 카디건",
+      "code": "MNPOSWE16822774300",
+      "subEn": "",
+      "spec": "블랙워치 콤보 · 100% 울(워셔블) · V넥 버튼 플래킷 · RL 로고 버튼 · 시그니처 포니 자수 · 웰트 포켓 2개",
+      "size": "사이즈 M / L · 남성 · 국내 보유 · 바로 발송 · 무료배송",
+      "price": 350000,
+      "priceLabel": "판매가",
+      "priceNote": "부티크 직수입 정품 · 무료배송",
+      "video": {
+        "src": "videos/polo_cardigan.mp4",
+        "poster": "videos/polo_cardigan_poster.jpg",
+        "alt": "폴로 랄프 로렌 플래드 워셔블 울 카디건 블랙워치"
+      },
+      "images": [
+        {
+          "src": "images/cardigan_1.jpg",
+          "alt": "플래드 워셔블 울 카디건 블랙워치 전면"
+        },
+        {
+          "src": "images/cardigan_2.jpg",
+          "alt": "플래드 워셔블 울 카디건 착용 컷"
+        },
+        {
+          "src": "images/cardigan_3.jpg",
+          "alt": "플래드 워셔블 울 카디건 넥·버튼 디테일"
+        },
+        {
+          "src": "images/cardigan_4.jpg",
+          "alt": "플래드 워셔블 울 카디건 후면"
+        },
+        {
+          "src": "images/cardigan_pack_m.jpg",
+          "alt": "플래드 워셔블 울 카디건 M 실링 포장 실물"
+        },
+        {
+          "src": "images/cardigan_pack_l.jpg",
+          "alt": "플래드 워셔블 울 카디건 L 실링 포장 실물"
+        },
+        {
+          "src": "images/cardigan_tag_qr.jpg",
+          "alt": "폴로 랄프 로렌 정품 QR 인증 라벨과 포니 자수 택"
+        }
+      ]
+    },
+    {
+      "id": "jacquemus-scarf",
+      "status": "on",
+      "brand": "JACQUEMUS",
+      "name": "레샤르프 프린지 로고 울 머플러",
+      "code": "ACU00435AOT4001",
+      "subEn": "",
+      "spec": "블랙 · 100% 버진울 · 니트 인타르시아 JACQUEMUS 로고 · 풍성한 프린지 마감 · 부티크 직수입 정품",
+      "size": "사이즈 ONE SIZE (UNI) · 남녀공용 · 무료배송",
+      "price": 296000,
+      "priceLabel": "부티크 직도매가",
+      "priceNote": "정식 소비자가 <s style=\"opacity:0.7;\">370,000원</s> 대비 20% 할인",
+      "video": null,
+      "images": [
+        {
+          "src": "images/jacquemus_worn_camel.jpg",
+          "alt": "자크뮈스 레샤르프 프린지 로고 울 머플러 카멜 코트 착용 컷"
+        },
+        {
+          "src": "images/jacquemus_worn_charcoal.jpg",
+          "alt": "자크뮈스 레샤르프 프린지 로고 울 머플러 차콜 코트 착용 컷"
+        },
+        {
+          "src": "images/jacquemus_logo_flat.jpg",
+          "alt": "자크뮈스 레샤르프 머플러 로고 펼친 정면 컷"
+        },
+        {
+          "src": "images/jacquemus_knot.jpg",
+          "alt": "자크뮈스 레샤르프 머플러 매듭 연출 컷"
+        },
+        {
+          "src": "images/jacquemus_folded.jpg",
+          "alt": "자크뮈스 레샤르프 머플러 접힌 정면 컷"
+        },
+        {
+          "src": "images/jacquemus_fringe.jpg",
+          "alt": "자크뮈스 레샤르프 머플러 프린지 디테일 컷"
+        },
+        {
+          "src": "images/jacquemus_pack_front.jpg",
+          "alt": "자크뮈스 레샤르프 머플러 실링 포장 실물 정면"
+        },
+        {
+          "src": "images/jacquemus_tag.jpg",
+          "alt": "자크뮈스 레샤르프 머플러 정품 라벨 ACU00435AOT4001 BLACK OS"
+        },
+        {
+          "src": "images/jacquemus_pack_back.jpg",
+          "alt": "자크뮈스 레샤르프 머플러 포장 뒷면 정품 라벨"
+        },
+        {
+          "src": "images/jacquemus_bubble.jpg",
+          "alt": "자크뮈스 머플러 버블랩 완충 포장"
+        }
+      ]
+    },
+    {
+      "id": "tomford-belt",
+      "status": "on",
+      "brand": "TOM FORD",
+      "name": "그레인 레더 T 아이콘 리버시블 벨트",
+      "code": "TB178 LCL236S ENB",
+      "subEn": "",
+      "spec": "브라운 · 블랙 리버서블 그레인 레더 · 폴리시드 실버 T 버클 · 폭 4cm · 이탈리아 부티크 직수입 정품",
+      "size": "주문 가능 사이즈 100호 (실측 허리 33~37인치)",
+      "price": 799000,
+      "priceLabel": "부티크 직도매가",
+      "priceNote": "",
+      "video": {
+        "src": "videos/tomford_belt.mp4",
+        "poster": "videos/tomford_belt_poster.jpg",
+        "alt": "톰포드 그레인 레더 T 아이콘 리버시블 벨트"
+      },
+      "images": [
+        {
+          "src": "images/tomford_1.jpg",
+          "alt": "톰포드 T 아이콘 리버시블 벨트 블랙"
+        },
+        {
+          "src": "images/tomford_2.jpg",
+          "alt": "톰포드 벨트 T 버클·스트랩 디테일"
+        },
+        {
+          "src": "images/tomford_3.jpg",
+          "alt": "톰포드 리버시블 벨트 브라운"
+        }
+      ]
+    },
+    {
+      "id": "stone-4100001",
+      "status": "soldout",
+      "brand": "STONE ISLAND",
+      "name": "4100001 크링클 랩스 후드 자켓",
+      "code": "L1S1541000-01S0A23-V0020",
+      "subEn": "",
+      "spec": "네이비 블루 · 26SS · 크링클 랩스 NY 방풍·발수 나일론 · 스톤아일랜드 컴퍼스 와펜",
+      "size": "사이즈 L · 남성",
+      "price": 840000,
+      "priceLabel": "판매가",
+      "priceNote": "부티크 직수입 정품 · 무료배송",
+      "video": {
+        "src": "videos/stone_4100001.mp4",
+        "poster": "videos/stone_4100001_poster.jpg",
+        "alt": "스톤 아일랜드 4100001 크링클 랩스 NY 후드 자켓 네이비 블루"
+      },
+      "images": [
+        {
+          "src": "images/stone_1.jpg",
+          "alt": "스톤 아일랜드 4100001 후드 자켓 네이비 블루"
+        },
+        {
+          "src": "images/stone_2.jpg",
+          "alt": "스톤 아일랜드 4100001 후드 자켓 착용 컷"
+        },
+        {
+          "src": "images/stone_3.jpg",
+          "alt": "스톤 아일랜드 컴퍼스 패치·지퍼 디테일"
+        }
+      ]
+    },
+    {
+      "id": "prada-wallet",
+      "status": "soldout",
+      "brand": "PRADA",
+      "name": "사피아노 레더 장지갑 블랙",
+      "code": "2MV836 QHH F0002",
+      "subEn": "",
+      "spec": "",
+      "size": "",
+      "price": 999000,
+      "priceLabel": "부티크 직도매가",
+      "priceNote": "",
+      "video": {
+        "src": "videos/prada.mp4",
+        "poster": "videos/prada_poster.jpg",
+        "alt": "프라다 사피아노 레더 장지갑 블랙"
+      },
+      "images": []
+    },
+    {
+      "id": "gucci-belt",
+      "status": "soldout",
+      "brand": "GUCCI",
+      "name": "GG 마몽 더블 G 벨트",
+      "code": "414516 AP00T 1000",
+      "subEn": "",
+      "spec": "블랙 레더 · 앤틱 골드 하드웨어 · 폭 3cm · 이탈리아 부티크 직수입 정품",
+      "size": "",
+      "price": null,
+      "priceLabel": "판매가",
+      "priceNote": "",
+      "video": {
+        "src": "videos/gucci_belt.mp4",
+        "poster": "videos/gucci_belt_poster.jpg",
+        "alt": "구찌 GG 마몽 더블 G 벨트 블랙 레더"
+      },
+      "images": []
+    },
+    {
+      "id": "ferragamo-necklace",
+      "status": "soldout",
+      "brand": "FERRAGAMO",
+      "name": "간치니 스몰 크리스탈 네클리스 실버",
+      "code": "760131 696655",
+      "subEn": "",
+      "spec": "",
+      "size": "",
+      "price": 219000,
+      "priceLabel": "부티크 직도매가",
+      "priceNote": "",
+      "video": null,
+      "images": [
+        {
+          "src": "images/ferragamo_necklace.png",
+          "alt": "페라가모 간치니 스몰 크리스탈 네클리스 실버"
+        }
+      ]
+    },
+    {
+      "id": "bottega-cardcase",
+      "status": "soldout",
+      "brand": "BOTTEGA VENETA",
+      "name": "인트레치아토 카프스킨 슬림 카드 케이스 블랙",
+      "code": "",
+      "subEn": "",
+      "spec": "",
+      "size": "",
+      "price": 445000,
+      "priceLabel": "부티크 직도매가",
+      "priceNote": "",
+      "video": null,
+      "images": [
+        {
+          "src": "images/bottega_cardcase.jpg",
+          "alt": "보테가베네타 인트레치아토 슬림 카드 케이스 블랙"
+        }
+      ]
+    },
+    {
+      "id": "moncler-cardigan",
+      "status": "soldout",
+      "brand": "MONCLER",
+      "name": "남성 패딩 다운 울 니트 가디건 블랙",
+      "code": "",
+      "subEn": "",
+      "spec": "",
+      "size": "",
+      "price": 1450000,
+      "priceLabel": "부티크 직도매가",
+      "priceNote": "",
+      "video": null,
+      "images": [
+        {
+          "src": "images/moncler_cardigan.jpg",
+          "alt": "몽클레르 남성 패딩 다운 울 니트 가디건 블랙"
+        }
+      ]
+    },
+    {
+      "id": "ami-knit",
+      "status": "soldout",
+      "brand": "AMI PARIS",
+      "name": "스몰 하트 로고 메리노 울 크루넥 니트",
+      "code": "",
+      "subEn": "",
+      "spec": "",
+      "size": "",
+      "price": 340000,
+      "priceLabel": "부티크 직도매가",
+      "priceNote": "",
+      "video": null,
+      "images": [
+        {
+          "src": "images/ami_knit.jpg",
+          "alt": "아미 스몰 하트 로고 메리노 울 크루넥 니트"
+        }
+      ]
+    }
+  ]
+}
