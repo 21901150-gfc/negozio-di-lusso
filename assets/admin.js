@@ -429,6 +429,7 @@
             localStorage.setItem(TOKEN_KEY, v);
             localStorage.setItem(TOKEN_HINT_KEY, v.slice(-4));
             renderPublish();
+            updateTokenState();
             setStatus('토큰을 이 브라우저에 저장했습니다.', 'ok');
             return;
         }
@@ -436,6 +437,7 @@
             localStorage.removeItem(TOKEN_KEY);
             localStorage.removeItem(TOKEN_HINT_KEY);
             renderPublish();
+            updateTokenState();
             setStatus('토큰을 삭제했습니다.', 'ok');
             return;
         }
