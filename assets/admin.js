@@ -332,7 +332,7 @@
         var act = btn.getAttribute('data-act');
 
         if (act === 'toggle') {
-            e.preventDefault();
+            /* details 는 브라우저가 직접 열고 닫는다. 열린 상태만 기억해 둔다. */
             var sum = btn.closest('details');
             var idx = btn.getAttribute('data-i');
             setTimeout(function () { openIds['idx' + idx] = sum.open; }, 0);

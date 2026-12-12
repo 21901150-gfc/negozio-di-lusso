@@ -48,6 +48,19 @@
             return '<div class="product-img ngl-noimg"><span>사진 준비 중</span></div>';
         }
 
+        /* 영상만 있는 상품은 갤러리 없이 영상 하나로 보여 준다 (품절 카드 원형과 동일) */
+        if (video && images.length === 0) {
+            return '<div class="product-img has-video">'
+                + '<video class="product-video" loop muted playsinline webkit-playsinline preload="metadata"'
+                + ' poster="' + esc(poster) + '" width="1400" height="602" disablepictureinpicture'
+                + ' aria-label="' + esc(video.alt || name) + ' 쇼케이스 영상">'
+                + '<source src="' + esc(video.src) + '" type="video/mp4">'
+                + '<img src="' + esc(poster) + '" alt="' + esc(video.alt || name) + '">'
+                + '</video>'
+                + badge
+                + '</div>';
+        }
+
         /* 사진 한 장짜리 상품은 갤러리 없이 크게 보여 준다 */
         if (!video && images.length === 1) {
             return '<div class="product-img">'
