@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T10:10:00+09:00",
+  "updatedAt": "2026-12-14T14:25:00+09:00",
   "settings": {
     "notice": "",
     "heroBadge": "OFFICIAL B2B BOUTIQUE SUPPLY",
@@ -56,12 +56,12 @@
       "subEn": "",
       "spec": "폴로 블랙 · 650 필파워 오리 다운 75% · 발수 립스탑 · 2웨이 지퍼 · 시그니처 포니 자수",
       "size": "사이즈 L (KR 105) · 남성 · 모크넥 · 지퍼 포켓 4개 · 드로스트링 밑단",
-      "price": 489000,
+      "price": 387000,
       "priceLabel": "판매가",
-      "priceNote": "공식몰 판매가 <s style=\"opacity:0.7;\">549,000원</s>(품절) 대비 11% 할인 · 미국 공식 유통 정품 · 무료배송",
+      "priceNote": "공식몰 판매가 <s style=\"opacity:0.7;\">549,000원</s>(품절) 대비 30% 할인 · 미국 공식 유통 정품 · 무료배송",
       "video": {
-        "src": "videos/gorham_vest.mp4",
-        "poster": "videos/gorham_vest_poster.jpg",
+        "src": "videos/gorham_vest.mp4?v=20261214c",
+        "poster": "videos/gorham_vest_poster.jpg?v=20261214c",
         "alt": "폴로 랄프 로렌 고햄 다운 베스트 폴로 블랙 사이즈 L"
       },
       "images": [
