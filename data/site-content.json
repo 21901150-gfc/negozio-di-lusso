@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T14:25:00+09:00",
+  "updatedAt": "2026-12-15T14:43:00+09:00",
   "settings": {
     "notice": "",
     "heroBadge": "OFFICIAL B2B BOUTIQUE SUPPLY",
@@ -204,9 +204,9 @@
       "priceLabel": "부티크 직도매가",
       "priceNote": "",
       "video": {
-        "src": "videos/tomford_belt.mp4",
-        "poster": "videos/tomford_belt_poster.jpg",
-        "alt": "톰포드 그레인 레더 T 아이콘 리버시블 벨트"
+        "src": "videos/tomford_belt_inspection.mp4?v=20261215",
+        "poster": "videos/tomford_belt_inspection_poster.jpg?v=20261215",
+        "alt": "톰포드 그레인 레더 T 아이콘 리버시블 벨트 실물 포장·검수"
       },
       "images": [
         {
