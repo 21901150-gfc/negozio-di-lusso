@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T21:05:00+09:00",
+  "updatedAt": "2026-12-17T21:01:36+09:00",
   "settings": {
     "notice": "",
     "heroBadge": "OFFICIAL B2B BOUTIQUE SUPPLY",
@@ -18,7 +18,7 @@
       "name": "빈티지 소프트 아치 로고 집 후드",
       "code": "715005",
       "subEn": "GAP Adult VintageSoft Arch Logo Zip Hoodie",
-      "spec": "오프 화이트 · 라이트 헤더 그레이 2컬러 · 면 77% · 폴리에스터 23% 소프트 기모 플리스 · 네이비 트윌 아플리케 아치 로고 · 미국 공식 온라인 스토어 정품",
+      "spec": "오프 화이트(Off White) 단일 컬러 · 면 77% · 폴리에스터 23% 소프트 기모 플리스 · 네이비 트윌 아플리케 아치 로고 · 미국 공식 온라인 스토어 정품",
       "size": "사이즈 L · 미국 릴랙스 핏 (국내 100~105 권장) · 남녀공용 · 무료배송",
       "price": 129000,
       "priceLabel": "판매가",
@@ -32,14 +32,6 @@
         {
           "src": "images/gap_offwhite_2.jpg",
           "alt": "갭 빈티지 소프트 아치 로고 집 후드 오프 화이트 전신 착용 컷"
-        },
-        {
-          "src": "images/gap_grey_1.jpg",
-          "alt": "갭 빈티지 소프트 아치 로고 집 후드 라이트 헤더 그레이 착용 컷"
-        },
-        {
-          "src": "images/gap_grey_2.jpg",
-          "alt": "갭 빈티지 소프트 아치 로고 집 후드 라이트 헤더 그레이 여성 착용 컷"
         }
       ]
     },
