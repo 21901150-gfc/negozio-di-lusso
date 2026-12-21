@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T21:06:00+09:00",
+  "updatedAt": "2026-12-21T17:24:44+09:00",
   "settings": {
     "notice": "",
     "heroBadge": "OFFICIAL B2B BOUTIQUE SUPPLY",
@@ -13,7 +13,7 @@
   "products": [
     {
       "id": "gap-arch-hoodie",
-      "status": "on",
+      "status": "soldout",
       "brand": "GAP",
       "name": "빈티지 소프트 아치 로고 집 후드",
       "code": "715005",
