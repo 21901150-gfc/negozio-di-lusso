@@ -73,7 +73,14 @@
         var thumbs = [];
         var total = 0;
 
-        if (video) {
+        /* 영상은 기본으로 첫 슬라이드. 상품에 videoIndex(0부터)가 있으면 그 위치에 끼워 넣는다. */
+        var videoPos = 0;
+        if (video && typeof p.videoIndex === 'number' && isFinite(p.videoIndex)) {
+            videoPos = Math.max(0, Math.min(images.length, Math.floor(p.videoIndex)));
+        }
+        var videoAdded = false;
+
+        function pushVideo() {
             var vAlt = video.alt || name;
             slides.push(
                 '<div class="gallery-slide' + (total === 0 ? ' is-active' : '') + '" data-kind="video" style="--bg:url(\'' + esc(poster) + '\')">'
@@ -92,9 +99,11 @@
                 + '</button>'
             );
             total += 1;
+            videoAdded = true;
         }
 
-        images.forEach(function (im) {
+        images.forEach(function (im, idx) {
+            if (video && !videoAdded && idx === videoPos) pushVideo();
             var alt = im.alt || name;
             slides.push(
                 '<div class="gallery-slide' + (total === 0 ? ' is-active' : '') + '" data-kind="image" style="--bg:url(\'' + esc(im.src) + '\')">'
@@ -108,6 +117,7 @@
             );
             total += 1;
         });
+        if (video && !videoAdded) pushVideo();
 
         return '<div class="product-img has-gallery">'
             + '<div class="gallery" data-gallery>'
