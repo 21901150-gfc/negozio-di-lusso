@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T21:32:00+09:00",
+  "updatedAt": "2026-12-26T10:25:00+09:00",
   "settings": {
     "notice": "",
     "heroBadge": "OFFICIAL B2B BOUTIQUE SUPPLY",
@@ -37,7 +37,7 @@
     },
     {
       "id": "kiton-knit-fit",
-      "status": "on",
+      "status": "soldout",
       "brand": "KITON",
       "name": "키톤 니트 핏 러닝 슈즈 블랙",
       "code": "USSFITSN008090309G",
